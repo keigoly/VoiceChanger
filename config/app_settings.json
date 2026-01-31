@@ -1,0 +1,44 @@
+{
+  "mixer": {
+    "simple": {
+      "vocal_gain": 0,
+      "inst_gain": -2.5
+    },
+    "pro": {
+      "vol_main": 0,
+      "vol_chorus": -4.0,
+      "vol_inst": -1.5,
+      "do_normalize": true
+    }
+  },
+  "slicer": {
+    "target_sr": 40000,
+    "min_sec": 3.0,
+    "max_sec": 10.0,
+    "silence_thresh": -40,
+    "min_silence_len": 0.3,
+    "hop_size": 10
+  },
+  "dataset_slicer": {
+    "target_sr": 40000,
+    "min_sec": 3.0,
+    "max_sec": 10.0,
+    "silence_thresh": -40,
+    "min_silence_len": 0.5
+  },
+  "output": {
+    "separated": "output/separated",
+    "cleaned": "cleaned_output",
+    "sliced": "output/sliced",
+    "converted": "output/converted",
+    "mixed": "output/mixed"
+  },
+  "gpu": {
+    "preferred_device": "cuda",
+    "fallback_to_cpu": true
+  },
+  "audio": {
+    "max_file_size_mb": 500,
+    "supported_formats": [".wav", ".mp3", ".flac", ".m4a", ".ogg", ".wma"]
+  }
+}

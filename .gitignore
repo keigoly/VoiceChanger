@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec.bak
+
+# 仮想環境
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログ
+*.log
+logs/
+
+# テスト
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 一時ファイル
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ビルド成果物
+dist/
+build/
+*.exe
+
+# 大きなファイル（GitHubの100MB制限を超えるファイル）
+# モデルファイル
+*.pth
+*.pt
+*.onnx
+*.index
+*.7z
+*.zip
+*.rar
+
+# RVC-beta0717フォルダ全体（大きなモデルファイルが含まれる）
+RVC-beta0717/
+
+# 作業用フォルダ（大きな音声ファイルが含まれる可能性がある）
+work/
+
+# モデルフォルダ
+models/*.onnx
+models/*.pth
+models/*.pt

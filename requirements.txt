@@ -1,0 +1,29 @@
+# Vocal Change プロジェクト依存関係
+
+# GUI
+customtkinter>=5.2.0
+tkinterdnd2>=0.3.0
+
+# 音声処理
+pydub>=0.25.1
+librosa>=0.10.0
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# 機械学習（オプション）
+# PyTorch - CPU版（CUDA版が必要な場合は別途インストール）
+# torch>=2.0.0
+# torchaudio>=2.0.0
+
+# ONNX Runtime（オプション - ハモリ除去用）
+# onnxruntime>=1.15.0
+# onnxruntime-gpu>=1.15.0  # GPU版が必要な場合
+
+# Demucs（オプション - 音源分離用）
+# demucs>=4.0.0
+
+# その他
+scipy>=1.10.0
+
+# EXEビルド用（オプション）
+# pyinstaller>=5.13.0

@@ -1,0 +1,41 @@
+========================================
+GitHubへのプッシュ手順（管理者権限PowerShell用）
+========================================
+
+以下のコマンドを管理者権限のPowerShellで順番に実行してください：
+
+1. ディレクトリに移動
+   cd g:\vocal_change
+
+2. 安全なディレクトリとして追加（重要！）
+   git config --global --add safe.directory G:/vocal_change
+
+3. Gitリポジトリの状態確認
+   git status
+
+4. ファイルをステージング
+   git add .
+
+5. コミット
+   git commit -m "Initial commit: Vocal Change tool with EXE support"
+
+6. ブランチをmainに設定
+   git branch -M main
+
+7. リモートリポジトリを追加
+   git remote remove origin
+   git remote add origin https://github.com/keigoly/VoiceChanger.git
+   git remote -v
+
+8. GitHubにプッシュ（認証が必要です）
+   git push -u origin main
+
+========================================
+注意事項
+========================================
+
+- ステップ2の`git config --global --add safe.directory`は必須です
+- ステップ8でGitHubの認証情報（ユーザー名とパーソナルアクセストークン）の入力が必要です
+- パスワードではなく、GitHubのパーソナルアクセストークン（PAT）を使用してください
+
+========================================
